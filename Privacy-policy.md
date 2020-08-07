@@ -1,3 +1,5 @@
+Privacy policy [개인정보처리방침]
+
 
 dc add-on extension does not collect any private user data of any kind.
 
